@@ -15,9 +15,11 @@ export default function Footer() {
             transition={{ duration: 0.8 }}
             className="md:col-span-4"
           >
-            <span className="font-serif text-2xl tracking-[0.35em] text-creme/30 font-light">
-              LUXOSA
-            </span>
+            <img
+              src="https://cdn.builder.io/api/v1/image/assets%2F1a3129085020492a815984fdc29ecc30%2F84afc78ebc4143a2bca3772eb17b7b45"
+              alt="LUXOSA"
+              className="h-16 w-auto object-contain"
+            />
             <p className="mt-4 text-[11px] tracking-[0.15em] text-creme/15 font-light">
               La bellezza è identità.
             </p>
