@@ -42,10 +42,12 @@ export default function Navigation() {
         <div className="max-w-[1600px] mx-auto px-6 md:px-12 lg:px-20">
           <div className="flex items-center justify-between h-20 md:h-24">
             {/* Logo */}
-            <a href="#" className="relative z-50">
-              <span className="font-serif text-2xl md:text-3xl tracking-[0.35em] text-creme font-light">
-                LUXOSA
-              </span>
+            <a href="#" className="relative z-50 h-16 md:h-20 flex items-center">
+              <img
+                src="https://cdn.builder.io/api/v1/image/assets%2F1a3129085020492a815984fdc29ecc30%2F774c63a5d7714541a78c3252cafc793c"
+                alt="LUXOSA"
+                className="h-full object-contain"
+              />
             </a>
 
             {/* Desktop Nav */}
