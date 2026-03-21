@@ -33,6 +33,18 @@ export default function Experiences() {
   return (
     <section id="experiences" className="relative py-32 md:py-44 bg-noir-light">
       <div ref={ref} className="max-w-[1600px] mx-auto px-6 md:px-12 lg:px-20">
+        {/* Banner */}
+        <motion.div
+          initial={{ opacity: 0, y: 20 }}
+          animate={isInView ? { opacity: 1, y: 0 } : {}}
+          transition={{ duration: 0.8, delay: 0.1 }}
+          className="mb-16 md:mb-20 inline-block border border-oro/40 rounded-full px-8 md:px-12 py-4"
+        >
+          <p className="font-serif text-sm md:text-base tracking-[0.2em] text-oro font-light">
+            Ama • Splendi • Osa
+          </p>
+        </motion.div>
+
         {/* Section header */}
         <motion.div
           initial={{ opacity: 0, y: 30 }}
