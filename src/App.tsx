@@ -2,6 +2,7 @@ import Navigation from './components/Navigation';
 import Hero from './components/Hero';
 import Marquee from './components/Marquee';
 import Philosophy from './components/Philosophy';
+import ExperiencesBanner from './components/ExperiencesBanner';
 import Divider from './components/Divider';
 import Experiences from './components/Experiences';
 import Method from './components/Method';
@@ -17,6 +18,7 @@ export default function App() {
       <Hero />
       <Marquee />
       <Philosophy />
+      <ExperiencesBanner />
       <Divider text="Esperienze" />
       <Experiences />
       <Divider />
