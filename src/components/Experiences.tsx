@@ -31,7 +31,7 @@ export default function Experiences() {
   const [activeIndex, setActiveIndex] = useState(0);
 
   return (
-    <section id="experiences" className="relative py-32 md:py-44 bg-noir-light">
+    <section id="experiences" className="relative bg-noir-light py-32 md:py-44">
       <div ref={ref} className="max-w-[1600px] mx-auto px-6 md:px-12 lg:px-20">
         {/* Section header */}
         <motion.div

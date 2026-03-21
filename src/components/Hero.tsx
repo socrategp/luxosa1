@@ -41,7 +41,7 @@ export default function Hero() {
             initial={{ y: 120 }}
             animate={{ y: 0 }}
             transition={{ duration: 1.2, delay: 1, ease: [0.22, 1, 0.36, 1] }}
-            className="font-serif text-5xl sm:text-6xl md:text-7xl lg:text-8xl xl:text-9xl font-light tracking-[0.02em] leading-[0.9] text-creme"
+            className="font-serif text-5xl sm:text-6xl md:text-7xl lg:text-8xl xl:text-9xl font-light tracking-[0.02em] leading-[0.9] text-creme -mt-[2px]"
           >
             La bellezza
           </motion.h1>
