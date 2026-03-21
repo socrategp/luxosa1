@@ -31,22 +31,21 @@ export default function Experiences() {
   const [activeIndex, setActiveIndex] = useState(0);
 
   return (
-    <section id="experiences" className="relative bg-noir-light">
-      {/* Full-width banner */}
-      <motion.div
-        initial={{ opacity: 0, y: 20 }}
-        animate={isInView ? { opacity: 1, y: 0 } : {}}
-        transition={{ duration: 0.8 }}
-        className="w-full border-y border-oro/20 px-6 md:px-12 lg:px-20 py-12 md:py-16 flex items-center justify-center"
-      >
-        <p className="font-serif text-3xl md:text-4xl lg:text-5xl tracking-[0.15em] text-oro font-light text-center max-w-4xl">
-          Ama, splendi, osa.
-        </p>
-      </motion.div>
+    <section id="experiences" className="relative bg-noir-light py-32 md:py-44">
+      <div ref={ref} className="max-w-[1600px] mx-auto px-6 md:px-12 lg:px-20">
+        {/* Full-width banner */}
+        <motion.div
+          initial={{ opacity: 0, y: 20 }}
+          animate={isInView ? { opacity: 1, y: 0 } : {}}
+          transition={{ duration: 0.8 }}
+          className="-mx-6 md:-mx-12 lg:-mx-20 mb-16 md:mb-20 border-b border-oro/20 px-6 md:px-12 lg:px-20 py-12 md:py-16 flex items-center justify-center"
+        >
+          <p className="font-serif text-3xl md:text-4xl lg:text-5xl tracking-[0.15em] text-oro font-light text-center max-w-4xl">
+            Ama, splendi, osa.
+          </p>
+        </motion.div>
 
-      <div className="relative py-32 md:py-44">
-        <div ref={ref} className="max-w-[1600px] mx-auto px-6 md:px-12 lg:px-20">
-          {/* Section header */}
+        {/* Section header */}
         <motion.div
           initial={{ opacity: 0, y: 30 }}
           animate={isInView ? { opacity: 1, y: 0 } : {}}
@@ -144,7 +143,6 @@ export default function Experiences() {
             ))}
           </div>
         </div>
-      </div>
       </div>
     </section>
   );
