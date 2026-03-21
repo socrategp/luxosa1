@@ -27,16 +27,6 @@ export default function Hero() {
 
       {/* Content */}
       <div className="relative z-10 h-full flex flex-col justify-end pb-24 md:pb-32 px-6 md:px-12 lg:px-20 max-w-[1600px] mx-auto">
-        {/* Monogram */}
-        <motion.img
-          src="https://cdn.builder.io/api/v1/image/assets%2F1a3129085020492a815984fdc29ecc30%2F84afc78ebc4143a2bca3772eb17b7b45"
-          alt="LUXOSA"
-          initial={{ opacity: 0, y: 30 }}
-          animate={{ opacity: 1, y: 0 }}
-          transition={{ duration: 1, delay: 0.6, ease: [0.22, 1, 0.36, 1] }}
-          className="w-32 md:w-48 lg:w-64 h-auto object-contain mb-12 origin-left"
-        />
-
         {/* Decorative line */}
         <motion.div
           initial={{ scaleX: 0 }}
